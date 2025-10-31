@@ -1,0 +1,6 @@
+Model,Accuracy,TPR_spam,FPR_spam
+DecisionTree(J48-like),0.9365,0.854,0.0369
+MultinomialNB,0.9154,0.764,0.0359
+KNN(k=5),0.9395,0.8137,0.02
+SVM(RBF),0.898,0.7857,0.0659
+RandomForest,0.9418,0.882,0.0389

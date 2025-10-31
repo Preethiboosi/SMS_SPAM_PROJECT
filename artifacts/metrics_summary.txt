@@ -1,0 +1,15 @@
+Model Results (10-fold CV)
+----------------------------
+DecisionTree (CART): Accuracy=0.9365, TPR_spam=0.854, FPR_spam=0.0369
+MultinomialNB: Accuracy=0.9154, TPR_spam=0.764, FPR_spam=0.0359
+KNN (k=5): Accuracy=0.9395, TPR_spam=0.8137, FPR_spam=0.02
+SVM (RBF): Accuracy=0.898, TPR_spam=0.7857, FPR_spam=0.0659
+RandomForest (200): Accuracy=0.9418, TPR_spam=0.882, FPR_spam=0.0389
+
+Best by Accuracy:
+{
+  "Model": "RandomForest (200)",
+  "Accuracy": 0.9418,
+  "TPR_spam": 0.882,
+  "FPR_spam": 0.0389
+}
